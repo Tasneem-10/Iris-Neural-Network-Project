@@ -572,7 +572,7 @@ with t4:
     c1, c2, c3 = st.columns(3)
     class_act = c1.selectbox("Hidden activation", ["ReLU", "Sigmoid", "Tanh"], key="class_act")
     class_penalty = c2.selectbox("Penalty", ["L2", "L1", "None"], key="class_penalty")
-    class_strength = c3.number_input("Penalty strength", 0.0, .05, .001, .001)
+    class_strength = c3.number_input( "Penalty strength", 0.0, 0.05, 0.001,  0.001,format="%.4f")
     class_dropout = st.slider("Dropout rate", 0.0, .7, .2, .05, key="class_dropout")
     class_lr = st.select_slider("Classifier learning rate", [.0001, .001, .01], value=.001, key="class_lr")
 
