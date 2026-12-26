@@ -1,6 +1,7 @@
-streamlit>=1.35
-numpy>=1.26
-pandas>=2.0
-matplotlib>=3.8
-scikit-learn>=1.4
-tensorflow>=2.15
+streamlit>=1.40,<2
+numpy>=1.26,<3
+scikit-learn>=1.5,<2
+matplotlib>=3.8,<4
+pandas>=2.2,<3
+tensorflow-cpu>=2.16,<2.23; sys_platform == "linux" and platform_machine == "x86_64"
+tensorflow>=2.16,<2.23; sys_platform != "linux" or platform_machine != "x86_64"
